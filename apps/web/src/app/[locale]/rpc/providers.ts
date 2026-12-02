@@ -94,6 +94,11 @@ export const RPC_PROVIDERS: readonly RpcProvider[] = [
     url: "https://nownodes.io/nodes/solana-sol",
   },
   { id: "orbitflare", name: "OrbitFlare", url: "https://orbitflare.com/" },
+    {
+    id: "publicnode",
+    name: "PublicNode",
+    url: "https://solana.publicnode.com/",
+  },
   {
     id: "quicknode",
     name: "Quicknode",
