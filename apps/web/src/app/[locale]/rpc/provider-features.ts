@@ -222,6 +222,24 @@ export const RPC_PROVIDER_FEATURES: Record<
       checkedOn: "2026-10-27",
     },
   },
+    publicnode: {
+    free: {
+      sourceUrl: "https://solana.publicnode.com/",
+      checkedOn: "2026-12-02",
+    },
+    websocket: {
+      sourceUrl: "https://solana.publicnode.com/",
+      checkedOn: "2026-12-02",
+    },
+    grpc: {
+      sourceUrl: "https://solana.publicnode.com/",
+      checkedOn: "2026-12-02",
+    },
+    dedicated: {
+      sourceUrl: "https://www.publicnode.com/contact",
+      checkedOn: "2026-12-02",
+    },
+  },
   quicknode: {
     websocket: {
       sourceUrl: "https://www.quicknode.com/docs/solana/api-overview",
